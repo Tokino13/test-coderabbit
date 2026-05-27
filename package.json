@@ -1,0 +1,19 @@
+{
+  "name": "html-to-pdf-electron",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows desktop app: paste HTML and generate a formatted PDF (Electron + Puppeteer).",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron --no-sandbox --disable-gpu .",
+    "lint": "node -c src/main/main.js && node -c src/main/preload.js"
+  },
+  "devDependencies": {
+    "electron": "^42.3.0"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

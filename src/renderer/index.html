@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HTML - PDF</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div>
+          <div class="title">HTML - PDF</div>
+          <div class="subtitle">Vloz HTML nebo zadej URL.</div>
+        </div>
+        <div class="actions">
+          <button id="btnGenerateUrl" class="btn secondary">PDF z URL</button>
+          <button id="btnGenerate" class="btn primary">PDF z HTML</button>
+        </div>
+      </header>
+      <main class="main">
+        <section class="panel">
+          <div class="panelHeader">
+            <div class="panelTitle">HTML vstup</div>
+          </div>
+          <textarea id="htmlInput" class="textarea" spellcheck="false" placeholder="Vloz HTML sem..."></textarea>
+        </section>
+        <section class="panel side">
+          <div class="panelHeader">
+            <div class="panelTitle">Vystup</div>
+          </div>
+          <div class="field">
+            <label class="label" for="urlInput">URL adres (kazda na novem radku)</label>
+            <textarea id="urlInput" class="textarea" spellcheck="false" placeholder="https://example.com/chapter-1&#10;https://example.com/chapter-2"></textarea>
+          </div>
+          <div class="field">
+            <label class="label" for="pdfPath">Cesta k PDF</label>
+            <input id="pdfPath" class="input" type="text" readonly placeholder="Klikni na tlacitko..." />
+          </div>
+          <div class="field">
+            <div class="label">Format stranky</div>
+            <select id="pageFormat" class="select">
+              <option value="A4" selected>A4</option>
+              <option value="Letter">Letter</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="toggle">
+              <input id="printBackground" type="checkbox" checked />
+              <span>Tisknout pozadi</span>
+            </label>
+          </div>
+          <div class="status" id="status"></div>
+          <div class="error" id="error"></div>
+        </section>
+      </main>
+    </div>
+    <script src="./renderer.js"></script>
+  </body>
+</html>
